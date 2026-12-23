@@ -1,0 +1,17 @@
+# Old design files kept aside, not part of the project
+/_old_files/
+
+# KiCad local and temporary files
+*-backups/
+_autosave-*
+~*.lck
+*.kicad_prl
+fp-info-cache
+
+# Firmware build output and the ch32fun checkout (mixer.bin is kept on purpose)
+/ch32fun/
+/firmware/*.elf
+/firmware/*.hex
+/firmware/*.lst
+/firmware/*.map
+/firmware/generated_*
